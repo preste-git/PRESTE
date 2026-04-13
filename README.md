@@ -6,7 +6,7 @@ and post-training evaluation.
 ## Setup
 
 The setup scripts create and populate a conda environment named `preste` by
-default. They intentionally refuse to operate on an environment named `qlora`.
+default. 
 
 ```bash
 # Create the conda environment and clone third-party sources.
